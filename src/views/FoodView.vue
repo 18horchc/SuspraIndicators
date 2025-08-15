@@ -118,7 +118,8 @@ function onBack() {
         <!-- F1 -->
         <v-text-field
           v-model="f1"
-          label="About how much money does your household spend on food and beverages in a typical week? ($ per week)"
+          label="About how much money does your household spend on food and beverages in a typical week? ($ per week) (Please include groceries, takeout, restaurants, alcohol, and all other sources of food or drink.
+          )"
           type="number"
           min="0"
           class="mb-4"
